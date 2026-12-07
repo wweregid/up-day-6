@@ -1,0 +1,46 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+:root {
+    --bs-primary: #007bff;
+    --bs-primary-rgb: 0, 123, 255;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-body-font-size: 16px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #ced4da;
+    color: #212529;
+}
+
+h1 { font-size: 36px; font-weight: 700; }
+h2 { font-size: 24px; font-weight: 500; }
+h3 { font-size: 18px; font-weight: 500; }
+small, .small, .form-text { font-size: 12px; font-weight: 300; }
+
+.navbar-site { background-color: #0d47a1; }
+.navbar-site .navbar-brand,
+.navbar-site .nav-link,
+.navbar-site .navbar-text { color: #ffffff; }
+
+.btn-primary {
+    --bs-btn-bg: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #0d47a1;
+    --bs-btn-hover-border-color: #0d47a1;
+    --bs-btn-active-bg: #0d47a1;
+    --bs-btn-active-border-color: #0d47a1;
+    --bs-btn-color: #ffffff;
+}
+
+.card-site { background-color: #dee2e6; border: 0; }
+.table-site { --bs-table-bg: #dee2e6; }
+.table-site thead th { background-color: #0d47a1; color: #ffffff; font-weight: 500; }
+a { color: #0d47a1; }
